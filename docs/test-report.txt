@@ -1,0 +1,33 @@
+Run by Claude on Linux, Python 3.12. Re-run on your machine before submitting.
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.3.4, pluggy-1.7.0
+rootdir: /home/claude/p/event-ticket-booking-system/backend
+plugins: cov-6.0.0, anyio-4.16.0
+collected 50 items
+
+tests/test_api.py .......                                                [ 14%]
+tests/test_auth_swagger.py ...................................           [ 84%]
+tests/test_event_admin.py ....                                           [ 92%]
+tests/test_event_rules.py ....                                           [100%]
+
+---------- coverage: platform linux, python 3.12.3-final-0 -----------
+Name                      Stmts   Miss  Cover   Missing
+-------------------------------------------------------
+app/__init__.py               3      0   100%
+app/database.py              13      4    69%   12-16
+app/dependencies.py          23      1    96%   35
+app/main.py                  30      2    93%   21, 25
+app/models.py                39      0   100%
+app/routers/__init__.py       0      0   100%
+app/routers/auth.py          22      1    95%   25
+app/routers/bookings.py      34      1    97%   29
+app/routers/events.py        66      0   100%
+app/schemas.py               64      0   100%
+app/security.py              21      0   100%
+app/timeutils.py              9      0   100%
+-------------------------------------------------------
+TOTAL                       324      9    97%
+
+
+============================= 50 passed in 19.68s ==============================
